@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-page="planner">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoyageFlow | Trip Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <header class="site-header compact">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">VoyageFlow</a>
+      <nav class="nav">
+        <a href="discover.html">Discover</a>
+        <a href="planner.html" class="active">Planner</a>
+        <a href="itinerary.html">Itinerary</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <a href="dashboard.html" class="btn btn-pill">Saved trips</a>
+    </div>
+  </header>
+
+  <main class="planner container">
+    <header class="section-header">
+      <p class="eyebrow">Gentle planning</p>
+      <h1>Move through a few steps and we’ll remember it for later.</h1>
+    </header>
+
+    <div class="planner-layout">
+      <div class="planner-steps" data-planner>
+        <div class="step active" data-step="1">
+          <h2>Trip basics</h2>
+          <label>
+            Destination
+            <input type="text" name="destination" placeholder="Kyoto, Japan" required>
+          </label>
+          <label>
+            Dates
+            <input type="text" name="dates" placeholder="Mar 12 - Mar 20">
+          </label>
+          <label>
+            Trip vibe
+            <select name="vibe">
+              <option value="relaxed">Relaxed & restorative</option>
+              <option value="adventurous">Adventurous</option>
+              <option value="cultural">Cultural immersion</option>
+              <option value="family">Family-friendly</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="step" data-step="2">
+          <h2>Preferences</h2>
+          <label>
+            Preferred climate
+            <select name="climate">
+              <option value="mild">Mild breezes</option>
+              <option value="warm">Warm + sunny</option>
+              <option value="cold">Cozy & cool</option>
+            </select>
+          </label>
+          <label>
+            Daily pace
+            <select name="pace">
+              <option value="unhurried">Unhurried</option>
+              <option value="balanced">Balanced</option>
+              <option value="full">Full itinerary</option>
+            </select>
+          </label>
+          <label>
+            Must-do activity
+            <input type="text" name="activity" placeholder="Sunrise hike, ceramics, etc.">
+          </label>
+        </div>
+
+        <div class="step" data-step="3">
+          <h2>Travelers</h2>
+          <label>
+            Travelers count
+            <input type="number" name="travelers" min="1" value="2">
+          </label>
+          <label>
+            Flexibility notes
+            <textarea name="notes" rows="3" placeholder="Long layovers ok, prefer boutique stays..."></textarea>
+          </label>
+          <div class="step-summary" data-summary>
+            <p>Fill the steps to see a quick overview.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="planner-controls">
+        <div class="progress" data-progress>
+          <span class="progress-bar"></span>
+        </div>
+        <div class="control-buttons">
+          <button class="btn btn-outline" data-action="prev-step" disabled>Back</button>
+          <button class="btn btn-primary" data-action="next-step">Next</button>
+        </div>
+        <p class="microcopy">Your trip auto-saves to the dashboard after the final step.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Need inspiration? <a href="discover.html">Browse destinations</a></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
+

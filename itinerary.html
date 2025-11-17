@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-page="itinerary">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoyageFlow | Sample Itinerary</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <header class="site-header compact">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">VoyageFlow</a>
+      <nav class="nav">
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="itinerary.html" class="active">Itinerary</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+      <a href="planner.html" class="btn btn-pill">Create new</a>
+    </div>
+  </header>
+
+  <main class="itinerary container">
+    <header class="section-header">
+      <p class="eyebrow">Preview vibes</p>
+      <h1>We mocked up travel stories so you can feel a sample flow.</h1>
+    </header>
+
+    <div class="itinerary-controls">
+      <label>
+        Choose an itinerary
+        <select data-itinerary-selector></select>
+      </label>
+      <button class="btn btn-outline" data-action="render-itinerary">Render details</button>
+    </div>
+
+    <div class="itinerary-display" data-itinerary-display>
+      <p>Pick an itinerary to reveal its rhythm.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>When you like what you see, make it yours in the planner.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
+

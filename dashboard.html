@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-page="dashboard">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoyageFlow | Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <header class="site-header compact">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">VoyageFlow</a>
+      <nav class="nav">
+        <a href="discover.html">Discover</a>
+        <a href="planner.html">Planner</a>
+        <a href="itinerary.html">Itinerary</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+      </nav>
+      <a href="planner.html" class="btn btn-pill">New trip</a>
+    </div>
+  </header>
+
+  <main class="dashboard container">
+    <section class="profile-card">
+      <div class="profile-avatar">PW</div>
+      <div>
+        <h1>Panwa’s travel shelf</h1>
+        <p>Saved drafts sync locally so you can refine plans when inspiration returns.</p>
+      </div>
+      <button class="btn btn-outline" data-action="clear-trips">Clear saved trips</button>
+    </section>
+
+    <section class="saved-trips">
+      <header class="section-header compact">
+        <p class="eyebrow">Saved itineraries</p>
+        <h2>Trips you’re nurturing</h2>
+      </header>
+      <div class="card-grid" data-saved-list>
+        <p class="placeholder">No trips yet. Create one in the planner.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>VoyageFlow keeps everything on your device. Refresh when ready.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
+

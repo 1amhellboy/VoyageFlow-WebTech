@@ -1,0 +1,11 @@
+<svg width="280" height="220" viewBox="0 0 280 220" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <linearGradient id="waveGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#73b1b0" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#3a6e6f" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 90C37 40 74 10 118 16C162 22 193 73 229 87C265 101 280 82 280 82V220H0V90Z" fill="url(#waveGradient)"/>
+  <path d="M0 125C35 119 78 149 108 149C138 149 170 121 197 116C224 111 245 127 280 132V220H0V125Z" fill="url(#waveGradient)" opacity="0.4"/>
+</svg>
+
